@@ -1,9 +1,10 @@
-sockmapd
+# sockmapd
 
 sockmapd is a socketmap server daemon for Mail Transfer Agents (MTA) that uses configurable database repositories for lookup tables.
 
 sockmapd is written in Go Lang
-Purpose
+
+## Purpose
 
 Mail Transfer Agents like Sendmail and Postfix can use either hash files, database queries, or socketmaps to lookup for valid recipients' eMail addresses, hosts or eMail addresses in blacklists or whitelists, or even header policies, just to mention a few examples.
 
